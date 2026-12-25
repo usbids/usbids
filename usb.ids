@@ -9,8 +9,8 @@
 #	The latest version can be obtained from
 #		http://www.linux-usb.org/usb.ids
 #
-# Version: 2026.12.24
-# Date:    2026-12-24 20:34:02
+# Version: 2026.12.25
+# Date:    2026-12-25 20:34:01
 #
 
 # Vendors, devices and interfaces. Please keep sorted.
@@ -23226,6 +23226,7 @@
 	0001  AuthentiKey
 3767  Fanatec
 	0101  Speedster 3 Forceshock Wheel
+37c5  OpenMV, LLC
 3838  WEM
 	0001  5-in-1 Card Reader
 	1031  2.4G Wireless Mouse
